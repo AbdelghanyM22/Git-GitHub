@@ -1,12 +1,20 @@
-# Git & GitHub — Abdelghany
+# Git & GitHub – Crash Course Notes
 
-Static website for GitHub Pages. The notes are based on the supplied Obsidian Markdown file.
+This repository contains a concise summary of the **Git & GitHub Crash Course** by [Big Data بالعربي](https://www.youtube.com/watch?v=Q6G-J54vgKc&list=PLrooD4hY1QqDjPYUvDsxjfh9np7DjBwAg&index=2&t=21261s).
 
-## Publish
-1. Upload all files and the `assets` folder to the root of `AbdelghanyM22/Git-GitHub`.
-2. In GitHub, open **Settings → Pages**.
-3. Under **Build and deployment**, choose **Deploy from a branch**.
-4. Select **main** (or your default branch) and **/(root)**, then Save.
-5. Wait for GitHub Pages to publish the site.
+The notes cover the essential concepts and practical commands needed to understand Git and GitHub, including:
 
-Expected URL: https://abdelghanym22.github.io/Git-GitHub/
+- Version Control Systems (VCS) and Git Architecture.
+- Git Objects, File States, and Basic Operations.
+- Undoing Changes, Tags, and Branching.
+- Branch Merging, Rebase, and Remote Repositories.
+- Working with Git in VS Code.
+- GitHub Repository Management and Basic Workflows.
+- Authentication using HTTPS and SSH.
+- Forking Repositories and Contributing to Projects.
+
+The content is organized into 18 sections, with practical Git commands, explanations, and illustrative images.
+
+**Purpose:** A quick reference for reviewing Git and GitHub fundamentals and their practical usage.
+
+URL: https://abdelghanym22.github.io/Git-GitHub/
