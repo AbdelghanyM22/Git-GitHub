@@ -1,0 +1,759 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/><meta content="width=device-width, initial-scale=1" name="viewport"/>
+<meta content="Git &amp; GitHub Crash Course notes — an organized summary in Arabic and English." name="description"/>
+<meta content="#f7f7f5" name="theme-color"/>
+<title>Git &amp; GitHub | Abdelghany</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&amp;family=Inter:wght@400;500;600;700;800&amp;family=JetBrains+Mono:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="styles.css" rel="stylesheet"/>
+</head>
+<body>
+<div class="app-shell">
+<aside class="sidebar" id="sidebar">
+<div aria-label="Git &amp; GitHub by Abdelghany" class="brand"><div><strong>Git &amp; GitHub</strong><small>by Abdelghany</small></div></div>
+<div class="sidebar-label">YOUR NOTES</div>
+<button class="home-link active" data-target="home"><span class="home-icon">⌂</span> Overview</button>
+<div class="sidebar-label section-label">COURSE CONTENT <span>18</span></div>
+<nav class="lesson-nav" id="lessonNav"><button class="nav-link" data-target="section-1" title="Intro to VCS"><span class="nav-number">01</span><span>Intro to VCS</span></button>
+<button class="nav-link" data-target="section-2" title="History of Git"><span class="nav-number">02</span><span>History of Git</span></button>
+<button class="nav-link" data-target="section-3" title="Git Architecture"><span class="nav-number">03</span><span>Git Architecture</span></button>
+<button class="nav-link" data-target="section-4" title="Git File States"><span class="nav-number">04</span><span>Git File States</span></button>
+<button class="nav-link" data-target="section-5" title="Install &amp; Initialize Git"><span class="nav-number">05</span><span>Install &amp; Initialize Git</span></button>
+<button class="nav-link" data-target="section-6" title="Explore Git Objects &amp; Trees"><span class="nav-number">06</span><span>Explore Git Objects &amp; Trees</span></button>
+<button class="nav-link" data-target="section-7" title="Basic Git Operations"><span class="nav-number">07</span><span>Basic Git Operations</span></button>
+<button class="nav-link" data-target="section-8" title="Undoing Things"><span class="nav-number">08</span><span>Undoing Things</span></button>
+<button class="nav-link" data-target="section-9" title="Tags"><span class="nav-number">09</span><span>Tags</span></button>
+<button class="nav-link" data-target="section-10" title="Git Branching"><span class="nav-number">10</span><span>Git Branching</span></button>
+<button class="nav-link" data-target="section-11" title="Merging Branches"><span class="nav-number">11</span><span>Merging Branches</span></button>
+<button class="nav-link" data-target="section-12" title="Working With Remotes"><span class="nav-number">12</span><span>Working With Remotes</span></button>
+<button class="nav-link" data-target="section-13" title="Git in VS Code"><span class="nav-number">13</span><span>Git in VS Code</span></button>
+<button class="nav-link" data-target="section-14" title="Intro to GitHub"><span class="nav-number">14</span><span>Intro to GitHub</span></button>
+<button class="nav-link" data-target="section-15" title="basic GitHub Repo Operations"><span class="nav-number">15</span><span>basic GitHub Repo Operations</span></button>
+<button class="nav-link" data-target="section-16" title="basic GitHub Workflow"><span class="nav-number">16</span><span>basic GitHub Workflow</span></button>
+<button class="nav-link" data-target="section-17" title="Authenticating to Push to GitHub"><span class="nav-number">17</span><span>Authenticating to Push to GitHub</span></button>
+<button class="nav-link" data-target="section-18" title="Forking GitHub Repos"><span class="nav-number">18</span><span>Forking GitHub Repos</span></button></nav>
+<div class="sidebar-footer"><span class="status-dot"></span> Crash Course Notes <span class="footer-version">2026</span></div>
+</aside>
+<main class="main-area">
+<header class="topbar">
+<button aria-label="Open menu" class="mobile-menu" id="mobileMenu">☰</button>
+<div class="breadcrumbs"><span>Abdelghany</span><b>/</b><span id="crumbCurrent">Overview</span></div>
+<div class="top-actions">
+<label class="search-box"><span>⌕</span><input autocomplete="off" id="searchInput" placeholder="Search the notes..." type="search"/><kbd>Ctrl K</kbd></label>
+<button aria-label="Toggle color theme" class="icon-btn" id="themeToggle" title="Toggle theme">☼</button>
+<a class="github-link" href="https://github.com/AbdelghanyM22/Git-GitHub" rel="noopener" target="_blank">GitHub ↗</a>
+</div>
+</header>
+<div class="search-results" hidden="" id="searchResults"></div>
+<div class="reading-layout">
+<div class="content-column">
+<section class="home-page" id="homePage">
+<div class="hero-eyebrow"><span class="eyebrow-line"></span> PERSONAL LEARNING NOTES</div>
+<h1>Git <span>&amp;</span> GitHub</h1>
+<p class="hero-subtitle">A Crash Course Summary</p>
+<div class="hero-rule"></div>
+<div class="intro-copy" dir="rtl">
+<p>الموقع ده بيجمع ملخص كراش كورس <strong>Git &amp; GitHub</strong> من قناة <strong>Big Data بالعربي</strong>.</p>
+<p>تقدر تستخدم القائمة الجانبية للتنقل بين الموضوعات، أو البحث للوصول بسرعة لأي أمر أو مفهوم.</p>
+<p class="source-line">المصدر: <a href="https://www.youtube.com/watch?v=Q6G-J54vgKc&amp;list=PLrooD4hY1QqDjPYUvDsxjfh9np7DjBwAg&amp;index=2&amp;t=21261s&amp;pp=iAQB" rel="noopener" target="_blank">Git &amp; GitHub Crash Course – Big Data بالعربي ↗</a></p>
+</div>
+<div class="hero-actions"><button class="primary-btn" data-target="section-1">Start reading <span>→</span></button><span class="reading-meta">18 Sections <i>·</i> Git fundamentals to GitHub workflow</span></div>
+<div class="overview-grid">
+<div class="overview-card"><span class="card-icon">⌘</span><strong>Git fundamentals</strong><small>VCS, architecture, objects &amp; file states</small></div>
+<div class="overview-card"><span class="card-icon">⑂</span><strong>Branching &amp; merging</strong><small>Branches, merge strategies &amp; remotes</small></div>
+<div class="overview-card"><span class="card-icon">◈</span><strong>GitHub workflow</strong><small>Repositories, authentication &amp; forks</small></div>
+</div>
+<div class="home-bottom"><span>MADE FOR LEARNING</span><span>ABDELGHANY · GIT &amp; GITHUB</span></div>
+</section>
+<div id="lessonsContainer"><article class="lesson" data-title="1. Intro to VCS" id="section-1">
+<div class="lesson-kicker">SECTION 01 / 18</div>
+<h1>1. Intro to VCS</h1>
+<div class="lesson-body" dir="rtl"><h4 dir="auto"><mark>🟢<strong>ايه هو الVCS:</strong></mark></h4>
+<ul>
+<li dir="auto">هو اختصار لVersion Control System وده software (بدأ في السبعينيات) بيtrack التعديلات اللي بعملها في أي فايل أنا بشتغل عليه وبيsave الفايل/ات بالتعديلات الجديدة في مكان خاص أقدر ارجع له واشوف انا عدلت المحتوى بتاع الفايل الأصلي كام مرة وأيه التعديل اللي تم.</li>
+<li dir="auto">ومن فكرته أسس <strong>لينوس تورفالدز</strong> الGit عشان يشارك عليه الsoftware الجديد بتاعه <strong>Linux</strong> والناس تقدر تشوف linux وتشارك في تطوير الSource Code بتاعه، وده بعدما شركة <strong>BitKeepers</strong> (من الشركات اللي كانت بتوفر الVCS) خلت في رسوم على الusers اللي عاوزين يشوفوا linux من الVCS (يعني هتدفع فلوس عشان تشوف حاجة مجانية أصلا 🤷‍♂️).</li>
+</ul>
+<hr/>
+</div>
+<nav aria-label="Lesson navigation" class="lesson-pager">
+<button class="pager-prev" data-step="-1">← Previous</button>
+<span>1 / 18</span>
+<button class="pager-next" data-step="1">Next →</button>
+</nav>
+</article><article class="lesson" data-title="2. History of Git" id="section-2">
+<div class="lesson-kicker">SECTION 02 / 18</div>
+<h1>2. History of Git</h1>
+<div class="lesson-body" dir="rtl"><h4 dir="auto"><mark>🟢-&gt; أنواعه:</mark></h4>
+<p dir="auto"><strong>1- الLocal VCS:</strong> عمليات الsoftware انا اللي بعملها بنفسي وأنا بس اللي اقدر اطَّلع على الversions اللي بتتعمل من الفايل الأصلي.</p>
+<p dir="auto">2- الCentral VCS: البيئة بتاعته بتبقى online ومكونة من:</p><ol><li dir="auto">الCentral Server: فيه الفايل الأصلي والشغل بيتم جواه(يعني لو الاتصال فصل الشغل هيقف).</li><li dir="auto">الComputers: اللي بيشتغل من خلالها الusers (النظام ده كان موجود في الشركات أكتر).</li></ol>
+<p dir="auto"><strong>3- الDistributed VCS:</strong> شبه الcentral في أني بوصل للفايل من server معين ولكن بقدر أclone نسخة من الفايل وانزلها على جهازي (قلت يclone مش يdownload لأن النسخة المُحمَّلة بتفضل متصلة بالفايل الأصلي بحيث لو حصله أي تعديل انا بقدر اعرفه علطول) ولما النسخة بتنزل بتعامل كLocal بقى. </p>
+<ul>
+<li dir="auto">وكمان اقدر استخدم النسخ الموجودة على أي جهاز موجود معايا على الserver ده.</li>
+<li dir="auto">الGit بقى هو Distributed وبيبقى Local لما بنزل الفايل عندي وابدأ اشتغل.</li>
+</ul>
+<hr/>
+<h4 dir="auto"><mark>🟢-&gt;  أزاي الVCS بيtrack التعديلات:</mark></h4>
+<ol>
+<li dir="auto">أول طريقة (الIncremental Differences) أنه يsave كل تعديل لوحده يعني النسخة الجديدة هيبقى فيها التعديل بس لكن محتوى الفايل نفسه موجودة في الفايل الأصلي بس.</li>
+<li dir="auto">تاني طريقة أنه بيsave الفايل كله بعد أي تعديل يتم عليه يعني النسخة الجديدة هيبقى فيها المحتوى الأساسي+التعديل، والGit بيستخدم الطريقة دي.</li>
+</ol>
+<hr/>
+</div>
+<nav aria-label="Lesson navigation" class="lesson-pager">
+<button class="pager-prev" data-step="-1">← Previous</button>
+<span>2 / 18</span>
+<button class="pager-next" data-step="1">Next →</button>
+</nav>
+</article><article class="lesson" data-title="3. Git Architecture" id="section-3">
+<div class="lesson-kicker">SECTION 03 / 18</div>
+<h1>3. Git Architecture</h1>
+<div class="lesson-body" dir="rtl"><ul>
+<li dir="auto">تكوين أي  الArchitecture في العموم يتم بناءاً على الRequirements بتاعة الSituation اللي انا فيها، وبتنقسم لنوعين: الNon-functional والFunctional.</li>
+<li dir="auto">الArchitecture بتاع VCSs كان عبارة عن Working Directory (اللي بعمل فيه التعديلات) و Git Repository (النسخ بتتحفظ فيه) اسمه ال(2Tree Architecture)</li>
+<li dir="auto">الRequirements في الGit كانت:</li>
+</ul>
+<h6 dir="auto"><strong>1- Track Everything:</strong></h6>
+<ul>
+<li dir="auto">عاوز النظام يراقب كل حاجة وكل تغيير فا حتى تغيير أسماء الفايلات مثلا محتاج يتراقب وبالتالي انا محتاج اعمل شبه تعريف تاني للfile أو الfolder اقدر اميزهم به، فأصبح الFile = Blob والFolder = Tree (الفرق أن كده النظام هيتتبع الcontent والmeta data بتاعتهم)</li>
+</ul>
+<h6 dir="auto"><strong>2- OS Independent:</strong> يعني يشتغل على أي نظام تشغيل</h6>
+<ul>
+<li dir="auto">هخلي التصميم بتاعه بسيط ومفيهوش أي حاجة معقدة زي الdatabases مثلا وبالنسبة للWD والRepo فا هخلي الRepo عبارة عن Tree جوا الWD وهيبقى اسمه (git repo.)</li>
+</ul>
+<h6 dir="auto"><strong>3- Unique ID:</strong> for any object</h6>
+<ul><li dir="auto"><p dir="auto">هعمل identifier لكل object عن طريق hash function زي:</p><ol><li dir="auto">الMD-5</li><li dir="auto">الSHA-1 (Secure Hash Algorithm) ودي بتطلع 160 bits يعني 40 characters</li></ol><ul><li dir="auto">الcommand اللي بيعمل هاش: <code>git hash-object --stdin</code> أو <code>shasum</code></li><li dir="auto">🟢 ملحوظة: الshasum بتزود الtype, size and null قبل الحاجة اللي هتhashها وده بيفرق في النتيجة.</li></ul></li></ul>
+<h6 dir="auto"><strong>4- Track History:</strong> كل تفاصيل التعديل اللي بيتم</h6>
+<ul>
+<li dir="auto">طب أزاي؟؟ قالك يبرنس عن طريق مقارنة الSHA-1 اللي أنت لسه عاملها لكل blob فا لو ظهر اختلاف بينهم يبقى أكيد حصل تعديل على الblob ده وهيتم تتبعه بالكامل.</li>
+</ul>
+<h6 dir="auto"><strong>5- No Content Change</strong></h6>
+<ul>
+<li dir="auto">ال<mark>🟢Git Architecture</mark> هو 3Tree Architecture عبارة عن الWD والRepo وبينهم الStaging Area (index) وهو يعتبر فايل عادي وأهميته أني بعمل فيه شبه حفظ مبدئي للversion عشان لو احتجت ارجع اعدل تاني في نفس المرة بدل ما اعمل commit وارجع فيه تاني.</li>
+</ul>
+<hr/>
+</div>
+<nav aria-label="Lesson navigation" class="lesson-pager">
+<button class="pager-prev" data-step="-1">← Previous</button>
+<span>3 / 18</span>
+<button class="pager-next" data-step="1">Next →</button>
+</nav>
+</article><article class="lesson" data-title="4. Git File States" id="section-4">
+<div class="lesson-kicker">SECTION 04 / 18</div>
+<h1>4. Git File States</h1>
+<div class="lesson-body" dir="rtl"><p dir="auto"><mark><strong>🟢 حالات الفايل:</strong></mark> بعرفها ب <code>git status</code> وده في الWD طبعاً.</p><ol><li dir="auto"><strong>ال(U)Untracked:</strong> لما الفايل بيبقى لسه في الWD.</li><li dir="auto"><strong>الTracked:</strong> لما بعمل staging للفايل بالcommand (git add) ولكن بيبقى مش معمول له version في الrepo لسه، الversion بتتعمل بالcommand (git commit).</li><li dir="auto"><strong>ال(M)Modified:</strong> ده Tracked File وcommited بس اتعمل عليه تعديل في الWD وبالتالي الSHA-1 بتاعته اتغيرت.</li><li dir="auto"><strong>الUnmodified:</strong> ده Tracked File وcommited من Git ولكن لم يتم التغيير فيه من آخر Commit يعني يتم تتبعه من git ومعتمد من git ولكن محتواه لم يتم تغييره.</li></ol>
+<hr/>
+</div>
+<nav aria-label="Lesson navigation" class="lesson-pager">
+<button class="pager-prev" data-step="-1">← Previous</button>
+<span>4 / 18</span>
+<button class="pager-next" data-step="1">Next →</button>
+</nav>
+</article><article class="lesson" data-title="5. Install &amp; Initialize Git" id="section-5">
+<div class="lesson-kicker">SECTION 05 / 18</div>
+<h1>5. Install &amp; Initialize Git</h1>
+<div class="lesson-body" dir="rtl"><ul>
+<li dir="auto">Introduce yourself to <strong>Git</strong>:  عشان أي تعديل هيتعمله هيتكتب فيه بيانات اللي عمله</li>
+</ul>
+<pre dir="ltr"><code>1- git config --global user.name "your username"
+2- git config --global user.email "your email"
+</code></pre>
+<ul>
+<li dir="auto">global -&gt; .يعني أي مشروع هيتعمل هيتسجل بالاسم والايميل ده إذا متمش تعديلهم</li>
+</ul>
+<pre dir="ltr"><code>3- git config --list
+</code></pre>
+<ul>
+<li dir="auto">--list -&gt; .دي بتعرض البيانات المسجلة</li>
+<li dir="auto">--system -&gt; .هيستخدم البيانات دي على كل المستخدمين بالمشاريع بتاعتهم</li>
+</ul>
+<pre dir="ltr"><code>4- mkdir dirname
+</code></pre>
+<ul>
+<li dir="auto">To create a new directory.</li>
+</ul>
+<pre dir="ltr"><code>5- cd dirname/
+</code></pre>
+<ul>
+<li dir="auto">To change the current directory.</li>
+</ul>
+<pre dir="ltr"><code>6- ls -al
+</code></pre>
+<ul>
+<li dir="auto">It shows all files in the directory and their metadata.</li>
+</ul>
+<pre dir="ltr"><code>7- echo "Hello World" &gt;&gt; file.txt
+-&gt; git status
+-&gt; git add file.txt
+-&gt; git commit -m "Add file.txt"
+</code></pre>
+<ul>
+<li dir="auto">Creating a text file, showing its status, adding to <strong>Index</strong> and then committing.</li>
+</ul>
+<pre dir="ltr"><code>8- git init
+</code></pre>
+<ul>
+<li dir="auto">To initialize the <mark>current directory</mark> and its files as a git repository with blobs and trees(they will be Untracked at the beginning).</li>
+</ul>
+<hr/>
+</div>
+<nav aria-label="Lesson navigation" class="lesson-pager">
+<button class="pager-prev" data-step="-1">← Previous</button>
+<span>5 / 18</span>
+<button class="pager-next" data-step="1">Next →</button>
+</nav>
+</article><article class="lesson" data-title="6. Explore Git Objects &amp; Trees" id="section-6">
+<div class="lesson-kicker">SECTION 06 / 18</div>
+<h1>6. Explore Git Objects &amp; Trees</h1>
+<div class="lesson-body" dir="rtl"><pre dir="ltr"><code>1- git ls-files (-s to show the SHA-1 for all files)
+</code></pre>
+<ul>
+<li dir="auto">To Explore all files in the Index(Staging Area).</li>
+</ul>
+<pre dir="ltr"><code>2- find .git/objects/ -type f (for files)
+</code></pre>
+<ul>
+<li dir="auto">To show all files in the .git repo.</li>
+<li dir="auto">نتيجة الأمر ده بتبقى Path الفايل وأخره الSHA-1 بتاعته كأنها اسمه، مثال؟</li>
+<li dir="auto">.git/objects/<mark>b7</mark>/<mark>b7</mark>aec520dec0a7516c18eb4c68b64ae1eb9b5a5e</li>
+<li dir="auto">الtrick هنا أن الSHA-1 (اللي هي اسم الفايل دلوقتي) متخزن في tree اسمها بقى هو أول 2chars في الSHA-1 وده للتنظيم مش أكتر.</li>
+</ul>
+<pre dir="ltr"><code>3- git cat-file -t (The file's SHA-1)
+</code></pre>
+<ul>
+<li dir="auto">To check the type of object.</li>
+</ul>
+<pre dir="ltr"><code>4- git cat-file -s (The file's SHA-1) 
+</code></pre>
+<ul>
+<li dir="auto">To check the size of object.</li>
+</ul>
+<pre dir="ltr"><code>5- git cat-file -p (The file's SHA-1)
+</code></pre>
+<ul>
+<li dir="auto">To check the content of object.</li>
+<li dir="auto">يبقى انا كده عملت فايل وحطيته جوا فولدر وبعدها حولتهم لgit repo وعملت لهم Staging كمان يبقى كده فاض ايه؟؟ بالظبط أني ابدأ اعمل أول version ليا من الفايل وده ب...</li>
+</ul>
+<pre dir="ltr"><code>6- git commit -m "An explanatory message" (-m is for message)
+7- git config --global core.editor "vim مثلاً"
+   git commit
+</code></pre>
+<ul>
+<li dir="auto"><p dir="auto">الcommand ده بيدي حرية أكتر في كتابة الmessage بتاعة الcommit.</p>
+</li>
+<li dir="auto"><p dir="auto">لو رجعت اشوف محتوى الgit repo. بعد الcommit هلاقي أن الفايل اتعمله أكتر من version...طب أزاي؟ قالك أن الفايل ده له حالة لواحده بيتعملها تتبع والفولدر اللي الفايل جواه نفس الكلام والفايل والفولدر لهما حالة برضه بيتم تتبعها وبالتالي الversions الجديدة بتبقى 3 لكل commit ومتعرفش تفرق الفايل من الفولدر...طب هو مش كده يعتبر لغبطة للuser؟ ما هو عمك بقى عمل object تالت غير BlobوTree اسمه <strong>Commit</strong> وده مجرد توصيف بيقولك الbatsh أو اللcommit اللي اتعملت كان فيها كام blob وكام tree واتعملت أمتى ومين عاملها.</p>
+</li>
+</ul>
+<pre dir="ltr"><code>8- git logs
+</code></pre>
+<ul>
+<li dir="auto">To show your git activities history.</li>
+</ul>
+<hr/>
+</div>
+<nav aria-label="Lesson navigation" class="lesson-pager">
+<button class="pager-prev" data-step="-1">← Previous</button>
+<span>6 / 18</span>
+<button class="pager-next" data-step="1">Next →</button>
+</nav>
+</article><article class="lesson" data-title="7. Basic Git Operations" id="section-7">
+<div class="lesson-kicker">SECTION 07 / 18</div>
+<h1>7. Basic Git Operations</h1>
+<div class="lesson-body" dir="rtl"><ul>
+<li dir="auto"><p dir="auto">لما بعمل commit لتاني version بتبدأ تشاور على الparent بتاعها واللي هو في الحالة دي هو <strong>الRoot Commit</strong> ولكن في الطبيعي أن الparent هو الversion اللي قبل آخر committed version والخط اللي بيتكون ده كله اسمه <strong>Branch</strong> يعني فرع زمني وgit بيسميه <strong>Master</strong>.</p>
+</li>
+<li dir="auto"><p dir="auto">في حاجة اسمها Head ودي مهمتها أنها تشاور على (هي pointer يعني) النسخة الزمنية (من عدد معين من النسخ) اللي أنا هستخدمها في الWD ولو أنا محددتهوش بيبستخدم آخر نسخة كـdefault.</p>
+</li>
+</ul>
+<pre dir="ltr"><code>1- git diff
+</code></pre>
+<ul>
+<li dir="auto">Shows all version differences (if exist) between the WD, the Index and the git repo.</li>
+</ul>
+<pre dir="ltr"><code>2- gir diff --stagging
+</code></pre>
+<ul>
+<li dir="auto">Shows all version differences (if exist) between the Index and the git repo.</li>
+</ul>
+<pre dir="ltr"><code>3- git show file.name(maybe its SHA-1)
+</code></pre>
+<ul>
+<li dir="auto">ده بيعرض تفاصيل الobject بداية من الcommit لحد محتوى الفايلات اللي جواه نفسها.</li>
+</ul>
+<pre dir="ltr"><code>4- git diff filename1..filename2 
+</code></pre>
+<ul>
+<li dir="auto">بيقارن بين 2 objects.</li>
+</ul>
+<hr/>
+</div>
+<nav aria-label="Lesson navigation" class="lesson-pager">
+<button class="pager-prev" data-step="-1">← Previous</button>
+<span>7 / 18</span>
+<button class="pager-next" data-step="1">Next →</button>
+</nav>
+</article><article class="lesson" data-title="8. Undoing Things" id="section-8">
+<div class="lesson-kicker">SECTION 08 / 18</div>
+<h1>8. Undoing Things</h1>
+<div class="lesson-body" dir="rtl"><ul>
+<li dir="auto">أي تعديل بيتم سواء اضافة أو حذف git بيعتبره اضاقة ليه؟؟ لأن فعلياً git مش بيمسح حاجة هو بس بيقولك أن فايل كذا ده أنت مسحته لكن لو عاوز تمسحه فعلا بتعمل كده من الOS نفسه أو...</li>
+</ul>
+<pre dir="ltr"><code>1- rm -rf .filename/
+</code></pre>
+<ul>
+<li dir="auto">طب لو أن عملت staging لـfile بالغلط وعاوز ارجعه تاني من Tracked لـUntracked؟؟</li>
+</ul>
+<pre dir="ltr"><code>2- git rm --cached filename
+</code></pre>
+<ul>
+<li dir="auto">لو شغال على فايل في الWD واحتجت ارجع لآخر نسخة له في الIndex؟؟</li>
+</ul>
+<pre dir="ltr"><code>3- git restore filename  (from modified to unmodified)
+</code></pre>
+<ul>
+<li dir="auto">كنا اتكلمنا عن الHead من شوية...قالك لو أنت عاوز تغيير الversion اللي هي بتشاور عليه بـ</li>
+</ul>
+<pre dir="ltr"><code>4- git reset HEAD~عدد الخطوات اللي هرجعها
+5- git reset --hard HEAD~عدد الخطوات اللي هرجعها
+</code></pre>
+<ul>
+<li dir="auto">الأولى بتغير الversion بس في الStaging Area فقط (وده الصح عشان لو في غلطة متسمعش علطول في الWD)<ul>
+<li dir="auto">التانية بتغير الversion وبتسمع في الWD مباشرة.</li>
+</ul>
+</li>
+</ul>
+<pre dir="ltr"><code>6- git reflog
+7- gti reset HEAD@{}
+</code></pre>
+<ul>
+<li dir="auto">الreflog بيعرض الhistory بتاعة الhead وباقي الversions.</li>
+<li dir="auto">لو عاوز ارجع الHead زي ما كان تاني.</li>
+</ul>
+<hr/>
+</div>
+<nav aria-label="Lesson navigation" class="lesson-pager">
+<button class="pager-prev" data-step="-1">← Previous</button>
+<span>8 / 18</span>
+<button class="pager-next" data-step="1">Next →</button>
+</nav>
+</article><article class="lesson" data-title="9. Tags" id="section-9">
+<div class="lesson-kicker">SECTION 09 / 18</div>
+<h1>9. Tags</h1>
+<div class="lesson-body" dir="rtl"><ul>
+<li dir="auto">مش شرط كل تعديل اعملّه commit اعتبره version جديدة يعني ممكن يبقى تصليح لحاجة معينة وبس، لكن أكيد في تعديل معين هعملّه commit وهيكون version مهم بالنسبة لي وهحتاج أني اعلّمه وسط باقي الcommits...وده هيتم باستخدام ال<strong>Tag Object</strong> وأهميته في تسهيل الانتقال بين النسخ المهمة.</li>
+<p dir="auto">الTag نوعين:</p><ol><li dir="auto"><strong>الLightweight</strong>: مجرد pointer لـspecific commit.</li><li dir="auto"><strong>الAnnotated</strong>: بيتم تخزين الtaged version كـfull objects في الgit db.</li></ol><p dir="auto">Annotated:</p><pre><code>1- git tag -a &lt;verison&gt; -m "&lt;msg&gt;"
+2- git show &lt;version&gt;</code></pre>
+</ul>
+<hr/>
+</div>
+<nav aria-label="Lesson navigation" class="lesson-pager">
+<button class="pager-prev" data-step="-1">← Previous</button>
+<span>9 / 18</span>
+<button class="pager-next" data-step="1">Next →</button>
+</nav>
+</article><article class="lesson" data-title="10. Git Branching" id="section-10">
+<div class="lesson-kicker">SECTION 10 / 18</div>
+<h1>10. Git Branching</h1>
+<div class="lesson-body" dir="rtl"><ul>
+<li dir="auto">من اسمه كده انا في الطبيعي عندي الLinear branch أو الTimeline الأساسي وفيه الHead بيشاور على الmaster والmaster بيشاور على آخر نسخة واللي بيبقى الWD شغال بيها بشكل ده...<img alt="branch-linear.webp" src="assets/branch-linear.webp"/></li>
+<li dir="auto">ممكن ابقى عاوز اعمل نسخة <mark>متفرعة</mark>(يعني هعمل branch جديد) من الmaster واجرب عليها شوية حاجات.<img alt="branch-create.webp" src="assets/branch-create.webp"/></li>
+</ul>
+<pre dir="ltr"><code>1- git branch &lt;branchname&gt;
+2- git branch
+</code></pre>
+<ul>
+<li dir="auto">وعشان ابدّل الbranch اللي انا فيه بأي واحد تاني...<code>&lt;git switch &lt;branchname</code> وطبعاً لو انا عامل تعديل في branch B وبعدها نقلت لـbranch A التعديل ده هيتشال لأن الbranches في الطبيعي <mark>منفصلة</mark> والتعديل اللي بيتعمل في B مش بيسمّع في A.</li>
+</ul>
+<hr/>
+</div>
+<nav aria-label="Lesson navigation" class="lesson-pager">
+<button class="pager-prev" data-step="-1">← Previous</button>
+<span>10 / 18</span>
+<button class="pager-next" data-step="1">Next →</button>
+</nav>
+</article><article class="lesson" data-title="11. Merging Branches" id="section-11">
+<div class="lesson-kicker">SECTION 11 / 18</div>
+<h1>11. Merging Branches</h1>
+<div class="lesson-body" dir="rtl"><ul>
+<li dir="auto">ممكن ادمج اتنين branches مع بعض عن طريقي انا بقف في branch A اللي هعمل فيه الدمج مع branch B...</li>
+</ul>
+<pre dir="ltr"><code>1- git switch &lt;A&gt;
+2- git merge &lt;B&gt;
+3- git branch  -&gt; To see the current branch after merging.
+
+4- git branch --merged  -&gt; Shows the current branch and his merged branches.
+5- git branch -d &lt;branchname&gt;  -&gt; Deletes a branch
+</code></pre>
+<ul>
+<li dir="auto"><p dir="auto">لحد هنا بتبقى حالة الmerge بسيطة لأن بيبقى في تفريع واحد طالع فا بدمجه وخلاص، طب لو كان في تفريعين من الbranch A واحد لbranch B والتاني اتعمل من A والmaster بيشاور عليه؟؟<img alt="three-way-merge.webp" src="assets/three-way-merge.webp"/></p>
+</li>
+<li dir="auto"><p dir="auto">في الحالة دي git بيستخدم الThree-Way Merge وده باختصار..
+أن git بيجيب آخر فايل مشترك بين الbranchين(الbase file) وبيضيف عليه تعديلات الbranch A وتعديلات الbranch B وبيعملّه commit(ده طبعا لو محصلش merge conflict) وبكده يبقى دمج الbranchين ✅
+<img alt="merge-result.webp" src="assets/merge-result.webp"/></p>
+</li>
+<li dir="auto"><p dir="auto">في command اسمه <strong>rebase</strong> وده هو هو الmerge ولكن الفرق أن لما بيعمل دمج بيرجع الbranch في خط واحد كأن محصلش حاجة.</p>
+</li>
+</ul>
+<hr/>
+</div>
+<nav aria-label="Lesson navigation" class="lesson-pager">
+<button class="pager-prev" data-step="-1">← Previous</button>
+<span>11 / 18</span>
+<button class="pager-next" data-step="1">Next →</button>
+</nav>
+</article><article class="lesson" data-title="12. Working With Remotes" id="section-12">
+<div class="lesson-kicker">SECTION 12 / 18</div>
+<h1>12. Working With Remotes</h1>
+<div class="lesson-body" dir="rtl"><ul>
+<li dir="auto">اتكلمنا على جزئية أن عندي server بclone a version من الrepo بتاعه(هو كان يعني ايه clone؟؟ طب ما تاخد تكلمه أنت..<a href="#section-2">شرح الـ Distributed VCS</a>) وبشتغل عليها وبعمل Push للفايل ده(أو Pull للupdates) على الserver repo تاني (وكده يبقى اسمه Remote Repo لأنه غير الLocal Repo اللي في المشروع) ، طب أنا بقدر اعمل  Push أو Pull أصلا فين؟
+1- ممكن في Repo تبع أي Server خاص.
+2- ممكن في فولدر تاني على نفس جهازك(تقدر تعمل Repo عادية داخل فولدر آخر وتربطها بمشروعك، أو تستخدم Bare Repo كمكان مركزي لتبادل الـ Commits).
+3- والأشهر هو استخدام GitHub أو GitLab.</li>
+<li dir="auto">لكن لو عندك Repo واحدة بس، ومفيش Remote متوصّل بيها، فمش عندك وجهة يرسل إليها <code>push</code> أو مصدر يجلب منه <code>pull</code>.
+<strong>-&gt;<mark>🟢Note:</mark></strong><ul>
+<li dir="auto">ال<code>commit</code> = تسجيل التغييرات في الـ Local Repo.</li>
+<li dir="auto">ال<code>push</code> = إرسال الـ Commits إلى Remote Repo.</li>
+<li dir="auto">ال<code>pull</code> = جلب التغييرات من Remote Repo ودمجها محليًا.</li>
+<li dir="auto">ال<code>fetch</code> = جلب التغييرات من Remote Repo بدون دمجها.</li>
+</ul>
+</li>
+<li dir="auto">طب أزاي بعمل Remote Repo؟؟ يُفضل أعمل split للterminal واحد لأوامر الremote وواحد للlocal...</li>
+</ul>
+<pre dir="ltr"><code>In Remote Repo Terminal:
+         ex: remote-repo
+1- mkdir &lt;remote.repo.name&gt;
+2- cd remote-repo/
+3- echo "Text" &gt;&gt; file1.txt (يعني احط أي فايل عشان الخطوة الجاية)
+4- git init
+---
+In Local Repo Terminal:     ex: local-repo
+1- git clone ./remote-repo/ &lt;local.repo.name&gt; (لو محددتش اسم هيتحفظ باسم الريموت)
+2- cd local-repo/
+وبكده بقى عندي الاتنين ريبوز واقدر استخدمهما بعد كده
+3- git remote
+output =&gt; origin -&gt; يعني الريبو اللي واقف فيه ده متاخد من ريموت ريبو
+
+4- git remote -v
+output =&gt; remote-repo url + العمليات اللي ممكن اطبقها عليه
+	ex: 
+		origin  https://github.com/USERNAME/my-project.git (fetch)
+		origin  https://github.com/USERNAME/my-project.git (push)
+</code></pre>
+<ul>
+<li dir="auto"><p dir="auto">لو عاوز اعرف عندي كام branch في الremote repo..بـ<code>git branch -r</code></p>
+</li>
+<li dir="auto"><p dir="auto">لو عاوز اربط الـ Local Repo الموجودة على جهازي بـ Remote Repo تانية، زي الRepo على GitHub مثلا......<code>&lt;git remote add &lt;shortname&gt; &lt;url</code></p>
+</li>
+<li dir="auto"><p dir="auto">بجيب الupdates اللي حصلت في الremote repo؟...<code>&lt;git fetch &lt;remote.name</code> ونفس الكلام مع push و pull.</p>
+</li>
+<li dir="auto"><p dir="auto">أي branch انا بعمله(يعني مكنش موجود قبل كده) غير الmaster بحتاج أني اعمله upstream branch في الremote عشان اقدر اعمل <code>push</code> عليه وميحصلش error (الlocal branch عشان اعمله <code>push</code> لازم يبقى في <strong>Tracking Branch</strong> مقابل له في الremote يعمل معاه Synchronization )</p>
+</li>
+<li dir="auto"><p dir="auto">طبعاً حل المشكلة دي في سطر واحد وهو أني هعمل الTracking Branch في الRemote وهرفع عليه في نفس الخطوة(بنفذه لمرة واحدة لأن الbranch ده جديد، ولما بضيفه خلاص هرفع عليه بعد كده عطلول)...</p>
+</li>
+</ul>
+<pre dir="ltr"><code>git push -u &lt;remote.name&gt; &lt;tracking.branch.name&gt;
+</code></pre>
+<hr/>
+</div>
+<nav aria-label="Lesson navigation" class="lesson-pager">
+<button class="pager-prev" data-step="-1">← Previous</button>
+<span>12 / 18</span>
+<button class="pager-next" data-step="1">Next →</button>
+</nav>
+</article><article class="lesson" data-title="13. Git in VS Code" id="section-13">
+<div class="lesson-kicker">SECTION 13 / 18</div>
+<h1>13. Git in VS Code</h1>
+<div class="lesson-body" dir="rtl"><ul>
+<li dir="auto">الsection كله شغل Practical فا المشاهدة مع التطبيق أفيد.</li>
+</ul>
+<hr/>
+</div>
+<nav aria-label="Lesson navigation" class="lesson-pager">
+<button class="pager-prev" data-step="-1">← Previous</button>
+<span>13 / 18</span>
+<button class="pager-next" data-step="1">Next →</button>
+</nav>
+</article><article class="lesson" data-title="14. Intro to GitHub" id="section-14">
+<div class="lesson-kicker">SECTION 14 / 18</div>
+<h1>14. Intro to GitHub</h1>
+<div class="lesson-body" dir="rtl"><ul>
+<li dir="auto">الGitHub هو Hosting Service for git repos بحيث أقدر ارفع عليه repos أو أaccess الrepos الموجودة عليه، وهو بيساعد Git أنه يبقى Distributed VCS.</li>
+<li dir="auto">1- عملت أكونت وعاوز اعمل Repo بقى، بختار new من الprofile...
+<img alt="github-create-repo.webp" src="assets/github-create-repo.webp"/></li>
+<li dir="auto">2- لازم اسم الريبو يكون unique، والREADME file(أهمهم) ده بيبقى ملخص للRepo وكده.
+<img alt="github-profile.webp" src="assets/github-profile.webp"/></li>
+</ul>
+<hr/>
+</div>
+<nav aria-label="Lesson navigation" class="lesson-pager">
+<button class="pager-prev" data-step="-1">← Previous</button>
+<span>14 / 18</span>
+<button class="pager-next" data-step="1">Next →</button>
+</nav>
+</article><article class="lesson" data-title="15. basic GitHub Repo Operations" id="section-15">
+<div class="lesson-kicker">SECTION 15 / 18</div>
+<h1>15. basic GitHub Repo Operations</h1>
+<div class="lesson-body" dir="rtl"><ul>
+<li dir="auto">طبَّق مع الفيديو برضه أحسن.😁<img alt="github-repo-operations.webp" src="assets/github-repo-operations.webp"/></li>
+</ul>
+<hr/>
+</div>
+<nav aria-label="Lesson navigation" class="lesson-pager">
+<button class="pager-prev" data-step="-1">← Previous</button>
+<span>15 / 18</span>
+<button class="pager-next" data-step="1">Next →</button>
+</nav>
+</article><article class="lesson" data-title="16. basic GitHub Workflow" id="section-16">
+<div class="lesson-kicker">SECTION 16 / 18</div>
+<h1>16. basic GitHub Workflow</h1>
+<div class="lesson-body" dir="rtl"><p dir="auto">الـ Basic GitHub Workflow هو الخطوات الأساسية اللي بتتبعها عشان تشتغل على مشروع باستخدام Git وGitHub، سواء لوحدك أو مع تيم.</p>
+<h4 dir="auto"><strong>خطواته:</strong></h4>
+<ol>
+<li dir="auto">Create / Clone Repository</li>
+</ol>
+<ul>
+<li dir="auto">بتنشئ مشروع جديد أو تنزّل مشروع موجود من GitHub.</li>
+</ul>
+<pre dir="ltr"><code>git clone &lt;REPO.URL&gt;
+</code></pre>
+<ol start="2">
+<li dir="auto">Make Changes</li>
+</ol>
+<ul>
+<li dir="auto">تعدّل الملفات أو تضيف ملفات جديدة في VS Code.</li>
+</ul>
+<ol start="3">
+<li dir="auto">Stage Changes</li>
+</ol>
+<ul>
+<li dir="auto">تختار التغييرات اللي عايز تسجلها.</li>
+</ul>
+<pre dir="ltr"><code>git add .
+</code></pre>
+<ol start="4">
+<li dir="auto">Commit</li>
+</ol>
+<ul>
+<li dir="auto">تسجل التغييرات في تاريخ المشروع.</li>
+</ul>
+<pre dir="ltr"><code>git commit -m "Add login page"
+</code></pre>
+<ol start="5">
+<li dir="auto">Push</li>
+</ol>
+<ul>
+<li dir="auto">ترفع الـ Commits إلى GitHub.</li>
+</ul>
+<pre dir="ltr"><code>git push
+</code></pre>
+<h3 dir="auto"><strong>لو بتشتغل مع تيم؟</strong></h3>
+<p dir="auto">غالبًا هتعمل الخطوات دي قبل ما تبدأ شغلك:</p>
+<pre dir="ltr"><code>git pull
+git switch -c feature-login
+</code></pre>
+<ul>
+<li dir="auto">الأول تجيب آخر التحديثات، والتاني ينشئ فرع جديد للشغل على ميزة تسجيل الدخول.</li>
+</ul>
+<p dir="auto">بعد ما تخلص:</p>
+<pre dir="ltr"><code>git add .
+git commit -m "Add login feature"
+git push -u origin feature-login
+</code></pre>
+<p dir="auto">بعدها بتفتح Pull Request (PR) على GitHub عشان أعضاء التيم يراجعوا التغييرات، وبعد الموافقة يتم دمجها في الفرع الأساسي.</p>
+<h3 dir="auto">ده الـWorkflow</h3>
+<pre dir="ltr"><code>Clone / Pull
+     ↓
+Make Changes
+     ↓
+git add
+     ↓
+git commit
+     ↓
+git push
+     ↓
+Pull Request → Review → Merge
+</code></pre>
+<p dir="auto">الفرق المهم: <code>commit</code> بيسجل التغييرات محليًا، لكن <code>push</code> بيرفعها إلى GitHub، والـ Pull Request وسيلة لمراجعة ودمج شغلك مع شغل التيم.</p>
+<hr/>
+</div>
+<nav aria-label="Lesson navigation" class="lesson-pager">
+<button class="pager-prev" data-step="-1">← Previous</button>
+<span>16 / 18</span>
+<button class="pager-next" data-step="1">Next →</button>
+</nav>
+</article><article class="lesson" data-title="17. Authenticating to Push to GitHub" id="section-17">
+<div class="lesson-kicker">SECTION 17 / 18</div>
+<h1>17. Authenticating to Push to GitHub</h1>
+<div class="lesson-body" dir="rtl"><h3 dir="auto"><strong>1. ليه محتاج Authentication؟</strong></h3>
+<p dir="auto">لما تكتب:</p>
+<pre dir="ltr"><code>git push origin main
+</code></pre>
+<ul>
+<li dir="auto">الGitHub محتاج يتأكد من هويتك، وإن عندك صلاحية ترفع التغييرات...فيه طريقتين أساسيتين للمصادقة:</li>
+</ul>
+<ol>
+<li dir="auto"><strong>HTTPS + Personal Access Token (PAT)</strong></li>
+</ol>
+<ul>
+<li dir="auto">بتستخدم رابط HTTPS، وبتصادق باستخدام Token بدل كلمة مرور حساب GitHub.</li>
+</ul>
+<ol>
+<li dir="auto"><strong>SSH Key</strong></li>
+</ol>
+<ul>
+<li dir="auto">بتنشئ مفتاحين، واحد عام (Public) بتضيفه لحساب GitHub، وواحد خاص (Private) بيفضل على جهازك.</li>
+</ul>
+<h3 dir="auto"><strong>2. الطريقة الأولى: HTTPS</strong></h3>
+<p dir="auto">لو رابط الـ Remote عندك بالشكل ده:</p>
+<pre dir="ltr"><code>https://github.com/USERNAME/REPO.git
+</code></pre>
+<p dir="auto">فأنت بتستخدم HTTPS.</p>
+<ul>
+<li dir="auto">لو Git طلب منك بيانات تسجيل الدخول، كلمة مرور حساب GitHub العادية مش هتشتغل للمصادقة على عمليات Git عبر HTTPS. بدلًا منها، تقدر تستخدم Personal Access Token.
+<mark>الخطوات:</mark></li>
+</ul>
+<ol>
+<li dir="auto">تدخل إعدادات GitHub وتفتح Developer settings.</li>
+<li dir="auto">تختار Personal access tokens.</li>
+<li dir="auto">تنشئ Token بصلاحيات مناسبة للـ Repository.</li>
+<li dir="auto">لما Git يطلب بيانات المصادقة، تستخدم اسم المستخدم والـ Token بدل كلمة المرور.</li>
+</ol>
+<h3 dir="auto"><strong>3. الطريقة الثانية: SSH</strong></h3>
+<ul>
+<li dir="auto">دي طريقة شائعة ومريحة لو هتستخدم Git باستمرار.</li>
+</ul>
+<h4 dir="auto">الخطوة الأولى: إنشاء SSH Key</h4>
+<ul>
+<li dir="auto">على Windows، افتح Terminal في VS Code واكتب:</li>
+</ul>
+<pre dir="ltr"><code>ssh-keygen -t ed25519 -C "your_email@example.com"
+</code></pre>
+<p dir="auto">اضغط Enter لاستخدام المسار الافتراضي، وحدد Passphrase لو حابب تضيف حماية للمفتاح الخاص.</p>
+<h4 dir="auto">الخطوة الثانية: عرض الـ Public Key</h4>
+<ul>
+<li dir="auto">لو بتستخدم PowerShell:</li>
+</ul>
+<pre dir="ltr"><code>Get-Content ~/.ssh/id_ed25519.pub
+</code></pre>
+<p dir="auto">انسخ الناتج، وبعدها افتح GitHub:</p>
+<ul>
+<li dir="auto">Settings → SSH and GPG keys → New SSH key
+<mark>مهم:</mark> انسخ الملف اللي آخره <code>.pub</code> فقط. ما تشاركش ملف <code>id_ed25519</code> لأنه المفتاح الخاص.</li>
+</ul>
+<h4 dir="auto">الخطوة الثالثة: اختبار الاتصال</h4>
+<pre dir="ltr"><code>ssh -T git@github.com
+</code></pre>
+<h4 dir="auto">الخطوة الرابعة: استخدام SSH للـ Remote</h4>
+<ul>
+<li dir="auto">لو الـ Remote عندك HTTPS، تقدر تغيّره إلى SSH:</li>
+</ul>
+<pre dir="ltr"><code>git remote set-url origin git@github.com:USERNAME/REPO.git
+</code></pre>
+<p dir="auto">وبعدها:</p>
+<pre dir="ltr"><code>git push origin main
+</code></pre>
+<p dir="auto">هيستخدم SSH للمصادقة، بشرط إن المفتاح متضاف صح وإن عندك صلاحية الكتابة على الـ Repository.</p>
+<hr/>
+</div>
+<nav aria-label="Lesson navigation" class="lesson-pager">
+<button class="pager-prev" data-step="-1">← Previous</button>
+<span>17 / 18</span>
+<button class="pager-next" data-step="1">Next →</button>
+</nav>
+</article><article class="lesson" data-title="18. Forking GitHub Repos" id="section-18">
+<div class="lesson-kicker">SECTION 18 / 18</div>
+<h1>18. Forking GitHub Repos</h1>
+<div class="lesson-body" dir="rtl"><ul>
+<li dir="auto">هو إنشاء نسخة من Repository موجودة على GitHub تحت حسابك أنت.</li>
+</ul>
+<h4 dir="auto"><strong>1. الفرق بين Fork و Clone</strong></h4>
+<ol>
+<li dir="auto"><strong>Fork</strong></li>
+</ol>
+<ul>
+<li dir="auto">بيعمل نسخة من الـ Repository على حسابك في GitHub، بحيث تقدر تعدّل فيها وتعمل Push من غير ما تحتاج صلاحية الكتابة في المشروع الأصلي.</li>
+</ul>
+<ol start="2">
+<li dir="auto"><strong>Clone</strong></li>
+</ol>
+<ul>
+<li dir="auto"><p dir="auto">بينزّل نسخة من الـ Repository على جهازك عشان تشتغل عليها محليًا.</p>
+</li>
+<li dir="auto"><p dir="auto">يعني ممكن تعمل Fork الأول على GitHub، وبعدها Clone للنسخة اللي بقت موجودة على حسابك.</p>
+</li>
+</ul>
+<h4 dir="auto"><strong>2. إزاي تعمل Fork لمشروع؟</strong></h4>
+<ul>
+<li dir="auto">خلينا نفترض إن فيه مشروع أصلي اسمه <code>awesome-project</code> على حساب شخص تاني.
+الخطوات:</li>
+</ul>
+<ol>
+<li dir="auto">افتح الـ Repository الأصلية على GitHub.</li>
+<li dir="auto">اضغط Fork.</li>
+<li dir="auto">اختار حسابك واضغط Create fork.</li>
+<li dir="auto">افتح نسختك الجديدة واضغط Code، وانسخ رابط HTTPS.</li>
+<li dir="auto">افتح Terminal واكتب:</li>
+</ol>
+<pre dir="ltr"><code>git clone https://github.com/YOUR_USERNAME/awesome-project.git
+cd awesome-project
+</code></pre>
+<p dir="auto">كده بقي عندك نسخة محلية تقدر تعدّل فيها.</p>
+<h4 dir="auto"><strong>3. إزاي تساهم في المشروع الأصلي؟</strong></h4>
+<ul>
+<li dir="auto">بعد ما تعدّل الكود، هتحتاج ترفع التغييرات على الـ Fork بتاعتك، وبعدين تطلب دمجها في المشروع الأصلي.</li>
+</ul>
+<pre dir="ltr"><code>git switch -c fix-bug
+</code></pre>
+<p dir="auto">بعد ما تعمل التعديلات:</p>
+<pre dir="ltr"><code>git add .
+git commit -m "Fix bug"
+git push -u origin fix-bug
+</code></pre>
+<ul>
+<li dir="auto">بعد كده افتح GitHub واعمل Pull Request (PR) من الفرع <code>fix-bug</code> في الـ Fork بتاعتك إلى الفرع المناسب في الـ Repository الأصلية.</li>
+<li dir="auto">صاحب المشروع يراجع التغييرات ويقرر إذا كان هيقبلها ويدمجها أم لا.</li>
+</ul>
+<h4 dir="auto"><strong>4. طيب إيه الفرق بين <code>origin</code> و<code>upstream</code> هنا؟</strong></h4>
+<p dir="auto">دي نقطة مهمة جدًا في الـ Fork Workflow.</p>
+<ul>
+<li dir="auto">ال<code>origin</code>: غالبًا الـ Fork الموجودة على حسابك.</li>
+<li dir="auto">ال<code>upstream</code>: الـ Repository الأصلية لصاحب المشروع.
+ممكن تضيف المشروع الأصلي كـ <code>upstream</code> كده:</li>
+</ul>
+<pre dir="ltr"><code>git remote add upstream https://github.com/ORIGINAL_OWNER/awesome-project.git
+</code></pre>
+<p dir="auto">وتتأكد من الروابط:</p>
+<pre dir="ltr"><code>git remote -v
+</code></pre>
+<p dir="auto">هيكون عندك تقريبًا:</p>
+<pre dir="ltr"><code>origin    https://github.com/YOUR_USERNAME/awesome-project.git
+upstream  https://github.com/ORIGINAL_OWNER/awesome-project.git
+</code></pre>
+<p dir="auto">لو المشروع الأصلي اتحدّث وعايز تجيب آخر تغييراته:</p>
+<pre dir="ltr"><code>git fetch upstream
+git switch main
+git merge upstream/main
+</code></pre>
+<p dir="auto">وبعدها تقدر تحدّث الـ Fork على GitHub:</p>
+<pre dir="ltr"><code>git push origin main
+</code></pre>
+<p dir="auto">لاحظ إن الخطوات دي بتفترض إن الفرع المحلي اسمه <code>main</code> وإن مفيش تغييرات محلية متعارضة أو غير محفوظة.</p>
+<hr/>
+</div>
+<nav aria-label="Lesson navigation" class="lesson-pager">
+<button class="pager-prev" data-step="-1">← Previous</button>
+<span>18 / 18</span>
+<button class="pager-next" data-step="1">Next →</button>
+</nav>
+</article></div>
+</div>
+<aside class="right-rail" id="rightRail"><div class="rail-sticky"><div class="rail-title">ON THIS PAGE</div><div class="rail-content" id="railContent"><span class="rail-muted">Select a section to see its contents.</span></div><div class="rail-note"><span class="note-symbol">✳</span><p>Use the sidebar to move between sections.</p></div></div></aside>
+</div>
+<footer class="site-footer"><span>Git &amp; GitHub · Abdelghany</span><a href="https://github.com/AbdelghanyM22/Git-GitHub" rel="noopener" target="_blank">View repository ↗</a></footer>
+</main>
+</div>
+<div class="mobile-overlay" id="mobileOverlay"></div>
+<script src="script.js"></script>
+</body></html>
